@@ -1,7 +1,13 @@
 # 🛡️ Scam Shield
 
 **AI-Powered Fraud & Scam Detection for Indian Users**  
-*Built for Buildathon 1.0*
+*Built by Team SynapTri for Buildathon 1.0*
+
+## 🌐 Live Demo
+- **Live Website:** [https://synaptri-scamshield.streamlit.app/](https://synaptri-scamshield.streamlit.app/)
+- **GitHub Repository:** [https://github.com/tanmayhariagrawal/scam-shield](https://github.com/tanmayhariagrawal/scam-shield)
+
+Scam Shield helps Indian users detect fraudulent SMS messages, WhatsApp scams, UPI/QR traps, and fake banking notifications using a hybrid Google Gemini AI + rule-based engine with English and Hindi support.
 
 ---
 

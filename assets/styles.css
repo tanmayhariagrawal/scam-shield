@@ -1,53 +1,55 @@
-/* Scam Shield - Clean Cybersecurity Dashboard (Team SynapTri) */
+/* Scam Shield - Cybersecurity SaaS Dashboard (Team SynapTri) */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 .stApp {
-    background-color: #060a13;
+    background: linear-gradient(180deg, #060b16 0%, #091122 100%);
     color: #e2e8f0;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
 .block-container {
-    padding-top: 1.75rem;
+    padding-top: 1.5rem;
     padding-bottom: 2.5rem;
-    max-width: 900px;
+    max-width: 1040px;
 }
 
-/* Header */
-.shield-hero {
+/* Top Brand Bar */
+.brand-bar {
     display: flex;
     align-items: center;
-    gap: 1rem;
-    background-color: #0d1424;
-    border: 1px solid rgba(56, 189, 248, 0.22);
+    gap: 0.9rem;
+    padding: 0.9rem 1.25rem;
+    background: #0d1526;
+    border: 1px solid rgba(56, 189, 248, 0.2);
     border-radius: 14px;
-    padding: 1.15rem 1.4rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 0.85rem;
 }
 
-.shield-logo-box {
-    flex-shrink: 0;
-    width: 50px;
-    height: 50px;
-    border-radius: 12px;
-    background-color: rgba(14, 165, 233, 0.14);
+.brand-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, rgba(6, 182, 212, 0.2), rgba(37, 99, 235, 0.22));
     border: 1px solid rgba(56, 189, 248, 0.35);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.65rem;
+    font-size: 1.45rem;
+    flex-shrink: 0;
 }
 
-.shield-title-row {
+.brand-title-row {
     display: flex;
     align-items: center;
-    gap: 0.6rem;
+    gap: 0.55rem;
     flex-wrap: wrap;
 }
 
-.shield-title {
-    font-size: 1.65rem;
+.brand-title {
+    font-size: 1.35rem;
     font-weight: 800;
-    letter-spacing: 0.03em;
+    letter-spacing: 0.04em;
     color: #38bdf8;
     margin: 0;
     line-height: 1.2;
@@ -57,158 +59,288 @@
     font-size: 0.72rem;
     font-weight: 600;
     color: #7dd3fc;
-    background-color: rgba(14, 165, 233, 0.12);
+    background: rgba(14, 165, 233, 0.12);
     border: 1px solid rgba(56, 189, 248, 0.28);
     border-radius: 999px;
-    padding: 0.18rem 0.6rem;
+    padding: 0.14rem 0.55rem;
 }
 
-.shield-tagline {
+.brand-tagline {
     color: #94a3b8;
-    font-size: 0.92rem;
-    margin: 0.25rem 0 0 0;
+    font-size: 0.86rem;
+    margin: 0.15rem 0 0 0;
 }
 
-/* Main Section Heading */
-.section-intro {
-    margin-bottom: 1rem;
+/* Landing Hero */
+.landing-hero {
+    background: linear-gradient(135deg, #0d1629 0%, #101d36 100%);
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    border-radius: 16px;
+    padding: 2rem 1.85rem;
+    margin: 0.75rem 0 1.25rem 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
 }
 
-.section-heading {
+.landing-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #22d3ee;
+    margin-bottom: 0.6rem;
+}
+
+.landing-headline {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: #f8fafc;
+    line-height: 1.25;
+    margin: 0 0 0.65rem 0;
+}
+
+.landing-sub {
+    color: #94a3b8;
+    font-size: 0.98rem;
+    line-height: 1.55;
+    margin: 0;
+    max-width: 720px;
+}
+
+/* Feature & How-It-Works Grids */
+.card-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 1.25rem 0;
+}
+
+.saas-card {
+    background: #0d1526;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 14px;
+    padding: 1.2rem 1.25rem;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.saas-card:hover {
+    border-color: rgba(56, 189, 248, 0.38);
+    transform: translateY(-2px);
+}
+
+.saas-card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin: 0 0 0.4rem 0;
+}
+
+.saas-card-text {
+    font-size: 0.89rem;
+    color: #94a3b8;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Section Header */
+.section-header {
+    margin: 0.75rem 0 0.9rem 0;
+}
+
+.section-title {
     font-size: 1.35rem;
     font-weight: 700;
     color: #f8fafc;
     margin: 0 0 0.25rem 0;
 }
 
-.section-desc {
-    color: #94a3b8;
+.section-sub {
     font-size: 0.92rem;
+    color: #94a3b8;
     margin: 0;
 }
 
-/* Cards */
-.cyber-card {
-    background-color: #0d1424;
-    border: 1px solid rgba(148, 163, 184, 0.18);
-    border-radius: 12px;
-    padding: 1.15rem 1.3rem;
-    margin-bottom: 1rem;
-}
-
-.card-heading {
-    font-size: 1rem;
-    font-weight: 700;
-    color: #f1f5f9;
-    margin-bottom: 0.65rem;
-}
-
+/* File Status Bar */
 .file-status-bar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #0d1424;
+    background: #0d1526;
     border: 1px solid rgba(56, 189, 248, 0.22);
     border-radius: 10px;
-    padding: 0.6rem 0.9rem;
+    padding: 0.6rem 0.95rem;
     margin: 0.6rem 0 0.85rem 0;
     font-size: 0.88rem;
 }
 
-/* Threat Assessment States */
-.threat-banner {
-    border-radius: 12px;
-    padding: 1.2rem 1.35rem;
-    margin-bottom: 1rem;
+/* Result Cards (Self-contained HTML — zero empty boxes) */
+.result-banner {
+    border-radius: 14px;
+    padding: 1.3rem 1.4rem;
+    margin: 1rem 0;
     border-left: 5px solid;
 }
 
-.threat-safe {
-    background-color: rgba(16, 185, 129, 0.08);
+.result-safe {
+    background: rgba(16, 185, 129, 0.09);
     border-color: #10b981;
     border-top: 1px solid rgba(16, 185, 129, 0.25);
     border-right: 1px solid rgba(16, 185, 129, 0.25);
     border-bottom: 1px solid rgba(16, 185, 129, 0.25);
 }
 
-.threat-suspicious {
-    background-color: rgba(245, 158, 11, 0.09);
+.result-suspicious {
+    background: rgba(245, 158, 11, 0.1);
     border-color: #f59e0b;
     border-top: 1px solid rgba(245, 158, 11, 0.28);
     border-right: 1px solid rgba(245, 158, 11, 0.28);
     border-bottom: 1px solid rgba(245, 158, 11, 0.28);
 }
 
-.threat-scam {
-    background-color: rgba(239, 68, 68, 0.1);
+.result-scam {
+    background: rgba(239, 68, 68, 0.11);
     border-color: #ef4444;
-    border-top: 1px solid rgba(239, 68, 68, 0.3);
-    border-right: 1px solid rgba(239, 68, 68, 0.3);
-    border-bottom: 1px solid rgba(239, 68, 68, 0.3);
+    border-top: 1px solid rgba(239, 68, 68, 0.32);
+    border-right: 1px solid rgba(239, 68, 68, 0.32);
+    border-bottom: 1px solid rgba(239, 68, 68, 0.32);
+}
+
+.result-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
 }
 
 .risk-badge {
     display: inline-block;
-    padding: 0.35rem 0.9rem;
+    padding: 0.35rem 0.95rem;
     border-radius: 999px;
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     letter-spacing: 0.04em;
-    margin-bottom: 0.5rem;
 }
 
 .risk-low {
-    background-color: rgba(16, 185, 129, 0.18);
+    background: rgba(16, 185, 129, 0.2);
     color: #34d399;
     border: 1px solid #10b981;
 }
 
 .risk-suspicious {
-    background-color: rgba(245, 158, 11, 0.18);
+    background: rgba(245, 158, 11, 0.2);
     color: #fbbf24;
     border: 1px solid #f59e0b;
 }
 
 .risk-scam {
-    background-color: rgba(239, 68, 68, 0.2);
+    background: rgba(239, 68, 68, 0.22);
     color: #f87171;
     border: 1px solid #ef4444;
 }
 
-/* Helpline & Footer */
-.helpline-card {
-    background-color: #0d1726;
-    border: 1px solid rgba(56, 189, 248, 0.28);
-    border-radius: 12px;
-    padding: 1.15rem 1.3rem;
-    margin-top: 1.25rem;
+.mode-pill {
+    font-size: 0.78rem;
+    color: #94a3b8;
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: 999px;
+    padding: 0.22rem 0.7rem;
+}
+
+.result-summary {
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin: 0.4rem 0 0 0;
+}
+
+.result-note {
+    margin-top: 0.7rem;
+    padding: 0.6rem 0.85rem;
+    border-radius: 8px;
+    background: rgba(16, 185, 129, 0.12);
+    color: #a7f3d0;
+    font-size: 0.86rem;
+}
+
+.result-cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.result-list {
+    margin: 0.35rem 0 0 0;
+    padding-left: 1.15rem;
+    color: #cbd5e1;
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.result-list li {
+    margin-bottom: 0.35rem;
+}
+
+/* Footer & Helpline */
+.app-footer {
+    background: #0b1323;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 14px;
+    padding: 1.1rem 1.35rem;
+    margin-top: 1.75rem;
+}
+
+.footer-helpline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
 }
 
 .disclaimer-text {
-    color: #94a3b8;
-    font-size: 0.82rem;
-    text-align: center;
-    margin-top: 1.35rem;
-    padding-top: 0.85rem;
-    border-top: 1px solid rgba(148, 163, 184, 0.15);
+    color: #64748b;
+    font-size: 0.8rem;
+    margin: 0.5rem 0 0 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
 }
 
 /* Responsive */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
+    .card-grid-3 {
+        grid-template-columns: 1fr;
+    }
+    .result-cols {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
     .block-container {
         padding-top: 1rem;
         padding-left: 0.85rem;
         padding-right: 0.85rem;
     }
-    .shield-hero {
-        padding: 1rem;
+    .landing-hero {
+        padding: 1.35rem 1.15rem;
     }
-    .shield-title {
-        font-size: 1.4rem;
-    }
-    .file-status-bar {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.25rem;
+    .landing-headline {
+        font-size: 1.45rem;
     }
 }
