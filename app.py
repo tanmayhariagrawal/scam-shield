@@ -245,7 +245,7 @@ def main() -> None:
         st.session_state.active_page = "home"
 
     # Top Header + Language Selector
-    top_left, top_right = st.columns([4, 1.1])
+    top_left, top_right = st.columns([3.6, 1.4])
     with top_right:
         lang_choice = st.selectbox(
             "Language / भाषा",

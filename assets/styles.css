@@ -9,9 +9,20 @@
 }
 
 .block-container {
-    padding-top: 1.5rem;
+    padding-top: 3.25rem;
     padding-bottom: 2.5rem;
     max-width: 1040px;
+}
+
+/* Ensure language dropdown is never clipped or hidden behind cards */
+div[data-testid="stSelectbox"] {
+    position: relative;
+    z-index: 50;
+    overflow: visible !important;
+}
+
+div[data-baseweb="popover"] {
+    z-index: 9999 !important;
 }
 
 /* Top Brand Bar */
@@ -333,7 +344,7 @@
 
 @media (max-width: 640px) {
     .block-container {
-        padding-top: 1rem;
+        padding-top: 2.75rem;
         padding-left: 0.85rem;
         padding-right: 0.85rem;
     }
