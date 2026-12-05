@@ -1,0 +1,214 @@
+/* Scam Shield - Clean Cybersecurity Dashboard (Team SynapTri) */
+
+.stApp {
+    background-color: #060a13;
+    color: #e2e8f0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.block-container {
+    padding-top: 1.75rem;
+    padding-bottom: 2.5rem;
+    max-width: 900px;
+}
+
+/* Header */
+.shield-hero {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: #0d1424;
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    border-radius: 14px;
+    padding: 1.15rem 1.4rem;
+    margin-bottom: 1.25rem;
+}
+
+.shield-logo-box {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background-color: rgba(14, 165, 233, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+}
+
+.shield-title-row {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+.shield-title {
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    color: #38bdf8;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.team-pill {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #7dd3fc;
+    background-color: rgba(14, 165, 233, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 999px;
+    padding: 0.18rem 0.6rem;
+}
+
+.shield-tagline {
+    color: #94a3b8;
+    font-size: 0.92rem;
+    margin: 0.25rem 0 0 0;
+}
+
+/* Main Section Heading */
+.section-intro {
+    margin-bottom: 1rem;
+}
+
+.section-heading {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #f8fafc;
+    margin: 0 0 0.25rem 0;
+}
+
+.section-desc {
+    color: #94a3b8;
+    font-size: 0.92rem;
+    margin: 0;
+}
+
+/* Cards */
+.cyber-card {
+    background-color: #0d1424;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 12px;
+    padding: 1.15rem 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.card-heading {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 0.65rem;
+}
+
+.file-status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0d1424;
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    border-radius: 10px;
+    padding: 0.6rem 0.9rem;
+    margin: 0.6rem 0 0.85rem 0;
+    font-size: 0.88rem;
+}
+
+/* Threat Assessment States */
+.threat-banner {
+    border-radius: 12px;
+    padding: 1.2rem 1.35rem;
+    margin-bottom: 1rem;
+    border-left: 5px solid;
+}
+
+.threat-safe {
+    background-color: rgba(16, 185, 129, 0.08);
+    border-color: #10b981;
+    border-top: 1px solid rgba(16, 185, 129, 0.25);
+    border-right: 1px solid rgba(16, 185, 129, 0.25);
+    border-bottom: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.threat-suspicious {
+    background-color: rgba(245, 158, 11, 0.09);
+    border-color: #f59e0b;
+    border-top: 1px solid rgba(245, 158, 11, 0.28);
+    border-right: 1px solid rgba(245, 158, 11, 0.28);
+    border-bottom: 1px solid rgba(245, 158, 11, 0.28);
+}
+
+.threat-scam {
+    background-color: rgba(239, 68, 68, 0.1);
+    border-color: #ef4444;
+    border-top: 1px solid rgba(239, 68, 68, 0.3);
+    border-right: 1px solid rgba(239, 68, 68, 0.3);
+    border-bottom: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.risk-badge {
+    display: inline-block;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.5rem;
+}
+
+.risk-low {
+    background-color: rgba(16, 185, 129, 0.18);
+    color: #34d399;
+    border: 1px solid #10b981;
+}
+
+.risk-suspicious {
+    background-color: rgba(245, 158, 11, 0.18);
+    color: #fbbf24;
+    border: 1px solid #f59e0b;
+}
+
+.risk-scam {
+    background-color: rgba(239, 68, 68, 0.2);
+    color: #f87171;
+    border: 1px solid #ef4444;
+}
+
+/* Helpline & Footer */
+.helpline-card {
+    background-color: #0d1726;
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 12px;
+    padding: 1.15rem 1.3rem;
+    margin-top: 1.25rem;
+}
+
+.disclaimer-text {
+    color: #94a3b8;
+    font-size: 0.82rem;
+    text-align: center;
+    margin-top: 1.35rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .block-container {
+        padding-top: 1rem;
+        padding-left: 0.85rem;
+        padding-right: 0.85rem;
+    }
+    .shield-hero {
+        padding: 1rem;
+    }
+    .shield-title {
+        font-size: 1.4rem;
+    }
+    .file-status-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+}

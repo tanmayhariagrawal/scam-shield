@@ -1,0 +1,24 @@
+# Environment & Secrets
+.env
+*.env.local
+.streamlit/secrets.toml
+
+# Temporary & Logs
+*.log
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
