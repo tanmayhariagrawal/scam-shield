@@ -8,8 +8,8 @@ TRANSLATIONS: Dict[str, Dict[str, str]] = {
         "app_tagline": "Think Before You Click. Detect Before You Trust.",
         "team_badge": "Team SynapTri",
         "nav_home": "Home",
-        "nav_message": "Message Scanner",
-        "nav_screenshot": "Screenshot Scanner",
+        "nav_message": "Analyze Message",
+        "nav_screenshot": "Analyze Screenshot",
         "nav_how": "How It Works",
         "landing_headline": "AI-Powered Fraud Detection for Indian Digital Payments & Messaging",
         "landing_sub": "Instantly analyze suspicious SMS, WhatsApp messages, UPI requests, and fake banking screenshots before you click or pay.",
@@ -74,8 +74,8 @@ TRANSLATIONS: Dict[str, Dict[str, str]] = {
         "app_tagline": "क्लिक करने से पहले सोचें। भरोसा करने से पहले जांचें।",
         "team_badge": "टीम SynapTri",
         "nav_home": "होम",
-        "nav_message": "संदेश स्कैनर",
-        "nav_screenshot": "स्क्रीनशॉट स्कैनर",
+        "nav_message": "संदेश जांचें",
+        "nav_screenshot": "स्क्रीनशॉट जांचें",
         "nav_how": "यह कैसे काम करता है",
         "landing_headline": "भारतीय डिजिटल भुगतान और मैसेजिंग के लिए AI-आधारित धोखाधड़ी पहचान",
         "landing_sub": "क्लिक या भुगतान करने से पहले संदिग्ध SMS, WhatsApp संदेश, UPI अनुरोध और नकली बैंकिंग स्क्रीनशॉट की तुरंत जांच करें।",
@@ -154,5 +154,10 @@ SAMPLE_MESSAGES: Dict[str, str] = {
 
 
 def t(lang: str, key: str) -> str:
-    """Return translated string for the given language and key."""
-    return TRANSLATIONS.get(lang, TRANSLATIONS["en"]).get(key, key)
+    """Return translated string for the given language and key, falling back to English."""
+    lang_map = TRANSLATIONS.get(lang, TRANSLATIONS["en"])
+    if key in lang_map and lang_map[key]:
+        return lang_map[key]
+    if key in TRANSLATIONS["en"] and TRANSLATIONS["en"][key]:
+        return TRANSLATIONS["en"][key]
+    return key.replace("_", " ").title()
